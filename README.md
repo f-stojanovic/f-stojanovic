@@ -16,5 +16,11 @@ went from 0% to over 90% within three months.
   compiled into checks, deployed and public. Two agents, OpenTelemetry spans with
   cost per step, and `agent-evals` pinned as a dependency grading its output.
   [Live](https://voice-check-m8b7.onrender.com)
+- [said-once](https://github.com/f-stojanovic/said-once) - a Claude Code plugin
+  that gives the agent a project memory. Rules said in passing are recorded with
+  who, when and why, end by themselves when a branch merges or a date passes, and
+  are blocked in code the second time they are broken. Plain Node, no
+  dependencies, no model calls of its own, with its known limits listed rather
+  than hidden. [Demo](https://youtu.be/ygr8QiZxasc)
 
 Belgrade; open to remote.
